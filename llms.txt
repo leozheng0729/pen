@@ -1,11 +1,11 @@
-# Webpage Highlighter Pen
+# PageInk (Webpage Highlighter Pen)
 
-> Chrome extension for annotating live webpages and exporting screenshot feedback.
+> PageInk is a Chrome extension for highlighting text, annotating live webpages with notes and arrows, and sharing annotated screenshots.
 
 ## Product facts
-- Free: up to 20 combined annotations per page; normal screenshots include a watermark; page highlights, recoloring and undo, screenshot preview and retake, feedback numbering, and three standard skins are included.
-- Pro: 9.99 USD one-time; unlimited annotations, watermark-free screenshots, 3x HD PNG, copying or downloading HTML and Markdown feedback, Obsidian Markdown export with a downloaded backup, local history, custom source information, two illustrated skins, and matching feedback numbers in HTML exports.
-- Annotations are local to the browser, with no cross-device cloud sync. Website changes can affect restoration.
+- Free: up to 15 combined annotations per page and 2 locally saved pages, with editable backup and restore. Includes the default highlighter palette, custom HEX colors, compact highlight navigation, screenshot preview and feedback numbering. Normal screenshots have a watermark.
+- Pro: 19.99 USD one-time limited offer (regular price 29.99 USD). Unlimited saved pages and annotations, Vivid and Pastel palettes, watermark-free screenshots, 3x HD PNG, HTML and Markdown feedback with screenshots, Obsidian and authorized Notion export, custom source information, and two illustrated skins.
+- Annotations are local to the browser. Editable backups can be moved between Chrome profiles; there is no automatic cloud sync. Website changes can affect restoration.
 - Screenshots cover the visible area. HD enlargement cannot create missing source details. The current menu does not offer full-page capture or PDF export.
 - Online sign-in and payment services are required for purchase and activation.
 
